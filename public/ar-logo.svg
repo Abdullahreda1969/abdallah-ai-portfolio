@@ -1,0 +1,64 @@
+<svg width="220" height="220" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="g" x1="30" y1="30" x2="190" y2="190">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Hexagon -->
+  <path
+    d="M110 25
+       L175 62
+       L175 138
+       L110 175
+       L45 138
+       L45 62
+       Z"
+    stroke="url(#g)"
+    stroke-width="6"
+    fill="rgba(34,211,238,0.03)"
+  />
+
+  <!-- A -->
+  <path
+    d="M78 145L110 70L142 145"
+    stroke="url(#g)"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M92 118H128"
+    stroke="url(#g)"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+
+  <!-- R -->
+  <path
+    d="M118 70H145C160 70 170 80 170 94C170 108 160 118 145 118H118"
+    stroke="url(#g)"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M142 118L170 145"
+    stroke="url(#g)"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+
+  <!-- AI Nodes -->
+  <circle cx="110" cy="25" r="5" fill="#22D3EE"/>
+  <circle cx="175" cy="62" r="5" fill="#22D3EE"/>
+  <circle cx="175" cy="138" r="5" fill="#4F46E5"/>
+  <circle cx="110" cy="175" r="5" fill="#4F46E5"/>
+  <circle cx="45" cy="138" r="5" fill="#22D3EE"/>
+  <circle cx="45" cy="62" r="5" fill="#4F46E5"/>
+
+</svg>
