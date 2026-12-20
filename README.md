@@ -122,9 +122,8 @@ Custom solutions that automate repetitive workflows and improve operational effi
 
 ## Connect
 
-Portfolio: https://abdullahreda1969.github.io/Portfolio
-
-GitHub: https://github.com/AbdullahReda1969
+Portfolio: [https://github.com/Abdullahreda1969/abdallah-ai-portfolio](https://github.com/AbdullahReda1969/abdallah-ai-portfolio)
+GitHub:[ https://github.com/AbdullahReda1969](https://github.com/Abdullahreda1969/abdallah-ai-portfolio/edit/main/README.md)
 
 ---
 
