@@ -4,7 +4,6 @@ type Project = {
   github: string;
   tech: string[];
   live?: string;
-  caseStudy?: string;
   image?: string;
 };
 
@@ -26,17 +25,6 @@ const projects: Project[] = [
       "Vercel",
     ],
   },
-
-  {
-    title: "AgentForge AI Engine",
-    description:
-      "Agent-based platform that generates runnable applications from natural-language prompts, with validation and automated correction.",
-    github: "https://github.com/Abdullahreda1969/AgentForge-API",
-    live: "https://rapidapi.com/abdullahreda1969/api/agentforge-ai-engine",
-    caseStudy: "/case-studies/agentforge",
-    tech: ["Python", "FastAPI", "LLM", "Multi-Agent", "Streamlit", "RapidAPI"],
-  },
-
   {
     title: "Plant Scanner",
     description:
@@ -44,7 +32,6 @@ const projects: Project[] = [
     github: "https://github.com/AI-Experiments-1969/plant-scanner-3",
     tech: ["AI", "Computer Vision"],
   },
-
   {
     title: "Potato Quality System",
     description:
@@ -58,31 +45,20 @@ export default function Projects() {
   return (
     <section id="projects" className="py-28 px-6">
       <div className="max-w-7xl mx-auto">
-
         <div className="text-center mb-14">
           <p className="text-cyan-400 uppercase tracking-widest mb-3">
             Portfolio
           </p>
-
           <h2 className="text-4xl md:text-5xl font-bold">
-            Projects
+            Other Projects
           </h2>
         </div>
 
         <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
-
           {projects.map((project) => (
             <div
               key={project.title}
-              className="
-              bg-zinc-950
-              border border-zinc-800
-              rounded-2xl
-              p-6
-              hover:border-cyan-500/40
-              transition
-              flex flex-col
-              "
+              className="bg-zinc-950 border border-zinc-800 rounded-2xl p-6 hover:border-cyan-500/40 transition flex flex-col"
             >
               {project.image && (
                 <img
@@ -92,27 +68,14 @@ export default function Projects() {
                 />
               )}
 
-              <h3 className="text-xl font-bold mb-4">
-                {project.title}
-              </h3>
-
-              <p className="text-zinc-400 mb-6">
-                {project.description}
-              </p>
+              <h3 className="text-xl font-bold mb-4">{project.title}</h3>
+              <p className="text-zinc-400 mb-6">{project.description}</p>
 
               <div className="flex flex-wrap gap-2 mb-6">
                 {project.tech.map((tech) => (
                   <span
                     key={tech}
-                    className="
-                    text-xs
-                    px-3
-                    py-1
-                    rounded-full
-                    bg-zinc-900
-                    border
-                    border-zinc-800
-                    "
+                    className="text-xs px-3 py-1 rounded-full bg-zinc-900 border border-zinc-800"
                   >
                     {tech}
                   </span>
@@ -130,16 +93,6 @@ export default function Projects() {
                     Live Demo →
                   </a>
                 )}
-
-                {project.caseStudy && (
-                  <a
-                    href={project.caseStudy}
-                    className="text-cyan-400 hover:text-cyan-300"
-                  >
-                    Case Study →
-                  </a>
-                )}
-
                 <a
                   href={project.github}
                   target="_blank"
@@ -151,9 +104,7 @@ export default function Projects() {
               </div>
             </div>
           ))}
-
         </div>
-
       </div>
     </section>
   );

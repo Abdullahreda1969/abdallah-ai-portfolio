@@ -1,19 +1,19 @@
 export default function WhatIBuild() {
   const services = [
     {
-      title: "AI Agents",
+      title: "Full-Stack Web Apps",
       description:
-        "Building intelligent multi-agent systems powered by modern LLM technologies.",
+        "Next.js (App Router) + React + TypeScript + Tailwind, with Supabase Auth, Postgres, and Row Level Security.",
     },
     {
-      title: "SaaS Platforms",
+      title: "AI Integrations",
       description:
-        "Designing and developing scalable SaaS products with modern web technologies.",
+        "LLM APIs (OpenAI-compatible / Groq) with structured output, extraction, and AI agent workflows.",
     },
     {
-      title: "Backend Architecture",
+      title: "Backends & APIs",
       description:
-        "Creating secure APIs, databases, and cloud-ready backend systems.",
+        "Python/FastAPI and Node.js REST APIs, authentication, role-based access, and clean integrations.",
     },
   ];
 
@@ -24,9 +24,8 @@ export default function WhatIBuild() {
           <p className="text-cyan-400 uppercase tracking-widest mb-3">
             What I Build
           </p>
-
           <h2 className="text-4xl md:text-5xl font-bold">
-            Solutions I Deliver
+            Services I Deliver
           </h2>
         </div>
 
@@ -36,13 +35,8 @@ export default function WhatIBuild() {
               key={service.title}
               className="p-8 rounded-2xl border border-zinc-800 bg-zinc-950"
             >
-              <h3 className="text-2xl font-bold mb-4">
-                {service.title}
-              </h3>
-
-              <p className="text-zinc-400">
-                {service.description}
-              </p>
+              <h3 className="text-2xl font-bold mb-4">{service.title}</h3>
+              <p className="text-zinc-400">{service.description}</p>
             </div>
           ))}
         </div>
