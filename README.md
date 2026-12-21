@@ -2,133 +2,71 @@
 
 # Abdullah Reda
 
-### AI Systems & Full-Stack Engineer
+### Full-Stack & AI Engineer · Next.js · Supabase · LLM APIs
 
-Building AI Agents • SaaS Platforms • Intelligent Automation • Cloud Solutions
+Building production-ready web apps and AI-powered systems.
 
-<p>
-I design and develop production-ready AI systems, multi-agent architectures, scalable APIs, and modern SaaS applications that solve real business problems.
-</p>
+**Available for freelance projects · Erbil, Iraq (GMT+3) · 4h daily overlap with US Eastern**
 
 </div>
 
 ---
 
-## About Me
+## What I build
 
-I'm an engineer focused on building intelligent software products that combine modern web technologies with artificial intelligence.
-
-My work spans:
-
-* AI Agents & Multi-Agent Systems
-* SaaS Product Development
-* Full-Stack Engineering
-* API Design & Integration
-* Cloud-Native Applications
-* Business Process Automation
-* AI-Powered Workflows
-
-I enjoy transforming ideas into scalable products that users can rely on in production.
+- **Full-stack web apps** — Next.js (App Router), React, TypeScript, Tailwind, Supabase (Auth + Postgres + RLS)
+- **AI integrations** — LLM APIs (OpenAI-compatible / Groq), structured extraction, AI agents, FastAPI services
+- **Backend & APIs** — Python/FastAPI, REST, authentication, role-based access
+- **Deployments** — Vercel, clean Git history, environment-variable hygiene
 
 ---
 
-## Core Expertise
+## Live demos
 
-### AI Engineering
+### AI Items — AI-assisted full-stack demo
+Turns free-text notes into structured records, with per-user data isolation.
+- Live: https://ai-items-demo.vercel.app
+- Code: https://github.com/Abdullahreda1969/ai-items-demo
+- Stack: Next.js 15 · TypeScript · Tailwind · Supabase Auth · Postgres RLS · Groq LLM · Vercel
 
-* AI Agents
-* Multi-Agent Systems
-* LLM Applications
-* RAG Architectures
-* AI Automation
-* Prompt Engineering
-* AI Integrations
+### AgentForge AI Engine
+Agent-based platform that generates runnable apps from natural-language prompts.
+- API on RapidAPI: https://rapidapi.com/abdullahreda1969/api/agentforge-ai-engine
+- Code: https://github.com/Abdullahreda1969/AgentForge-API
+- Case study: `/case-studies/agentforge` (in this portfolio)
+- Stack: Python · FastAPI · LLM · Multi-Agent · Streamlit
 
-### Full-Stack Development
+### Plant Scanner
+AI-powered plant analysis and identification.
+- Code: https://github.com/AI-Experiments-1969/plant-scanner-3
 
-* Next.js
-* React
-* TypeScript
-* Node.js
-* Express.js
-* REST APIs
-* PostgreSQL
-
-### Cloud & Infrastructure
-
-* Vercel
-* Supabase
-* Docker
-* CI/CD
-* GitHub Actions
-* Deployment Pipelines
+### Potato Quality System
+Machine learning for potato quality classification and inspection.
+- Code: https://github.com/Abdullahreda1969/potato-quality-system
 
 ---
 
-## Featured Projects
+## How I work
 
-### AgentForge
-
-A platform for building, managing, and orchestrating AI agents and intelligent workflows.
-
-### AgentForge API
-
-Scalable API infrastructure enabling AI-powered integrations, automation, and agent communication.
-
-### ProjectMaster Pro
-
-A modern project management platform designed for productivity, collaboration, and scalability.
-
-### Plant AI Solutions
-
-Computer vision and AI-powered tools for plant analysis, classification, and quality assessment.
-
-### AI Business Automation
-
-Custom solutions that automate repetitive workflows and improve operational efficiency.
+- **Demo-first** — small working slice before big commitments.
+- **Paid test task friendly** — happy to prove delivery on a short task.
+- **Clear async updates** — written progress, small commits, clean Git history.
+- **AI-assisted, human-reviewed** — I use Claude Code / Cursor daily and review every generated line before it ships.
 
 ---
 
-## What I'm Currently Working On
+## Tech
 
-* Advanced AI Agent Architectures
-* Multi-Agent Collaboration Systems
-* AI-Powered SaaS Platforms
-* Workflow Automation Products
-* Cloud-Scale Backend Systems
-
----
-
-## Engineering Principles
-
-* Build for scalability
-* Automate repetitive work
-* Keep systems maintainable
-* Focus on business impact
-* Deliver production-ready solutions
+**Frontend:** Next.js (App Router), React, TypeScript, Tailwind CSS  
+**Backend:** Node.js, Python, FastAPI, REST APIs  
+**Data:** PostgreSQL, Supabase (Auth, RLS)  
+**AI:** LLM APIs, structured output (JSON mode), agents  
+**Infra:** Vercel, Docker, GitHub Actions
 
 ---
 
-## Open For
+## Contact
 
-* AI Engineering Projects
-* SaaS Development
-* API Architecture
-* Technical Consulting
-* Long-Term Collaborations
-* Startup Partnerships
-
----
-
-## Connect
-
-Portfolio: [https://github.com/Abdullahreda1969/abdallah-ai-portfolio](https://github.com/AbdullahReda1969/abdallah-ai-portfolio)
-GitHub:[ https://github.com/AbdullahReda1969](https://github.com/Abdullahreda1969/abdallah-ai-portfolio/edit/main/README.md)
-
----
-
-<div align="center">
-
-### Building intelligent systems that create measurable value.
-
-</div>
+- Freelancer: https://www.freelancer.com/u/abdallahreda1969
+- GitHub: https://github.com/AbdullahReda1969
+- Email: abdallahreda1969@gmail.com
