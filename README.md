@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # Abdullah Reda
 
@@ -70,3 +70,17 @@ Machine learning for potato quality classification and inspection.
 - Freelancer: https://www.freelancer.com/u/abdallahreda1969
 - GitHub: https://github.com/AbdullahReda1969
 - Email: abdallahreda1969@gmail.com
+
+---
+
+## Java / Spring Boot — BrainServe Visitor QR Check-In (Vertical Slice)
+
+A production-grade vertical slice of a QR-based visitor check-in platform:
+
+- **Stack**: Java 21, Spring Boot 4, Spring Security/BCrypt, React + TypeScript, PostgreSQL/Flyway-ready, H2 (demo), Outbox/Kafka-ready, Docker, JUnit, MockMvc
+- **Features**: 7-role RBAC, full appointment state machine, emergency list rule (4 → 5 → 409 → 4), signed QR check-in, OTP verification, audit history, salary isolation, Maker-Checker
+- **Tests**: JUnit/MockMvc — full journey, RBAC, salary isolation, maker-checker
+
+**Repository**: https://github.com/Abdullahreda1969/proposal-brainserve-visitor-qr
+**Walkthrough PDF**: https://github.com/Abdullahreda1969/proposal-brainserve-visitor-qr/blob/main/docs/BrainServe_Walkthrough_Proof.pdf
+
